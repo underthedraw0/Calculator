@@ -19,7 +19,6 @@ set(SOURCES
     src/mainwindow.cpp
     src/calculator_engine.cpp
     src/expression_parser.cpp
-    src/register_memory.cpp
 )
 
 set(HEADERS
