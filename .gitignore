@@ -1,0 +1,40 @@
+# Qt 构建产物
+build/
+*/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.pro.user
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# 编译输出
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.dll
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Qt Creator
+*.autosave
+*.creator.user
+*.creator.user.*
+
+# 报告
+report/*.pdf
+report/*.docx
