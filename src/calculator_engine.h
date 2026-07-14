@@ -3,7 +3,6 @@
 
 #include <QObject>
 #include <QString>
-#include <stdexcept>
 #include "expression_parser.h"
 #include "register_memory.h"
 
