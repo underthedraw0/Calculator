@@ -214,7 +214,7 @@ void MainWindow::setupConnections() {
         memoryIndicator_->setText(hasMem ? "M" : "");
     });
     connect(engine_, &CalculatorEngine::errorOccurred, this,
-            [this](const QString &msg) {
+            [this](const QString & /*msg*/) {
         // 显示错误后 1.5 秒自动清除
         QTimer::singleShot(1500, this, [this]() {
             if (engine_->state() == CalculatorEngine::State::ERROR) {
