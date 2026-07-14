@@ -35,8 +35,11 @@ Thumbs.db
 *.creator.user
 *.creator.user.*
 
-# 报告
+# 报告（保留docx）
 report/*.pdf
-report/*.docx
 *.pptx
 ~$*
+
+# Qt Creator 本地配置
+.qtcreator/
+build_qmake/
