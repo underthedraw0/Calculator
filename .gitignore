@@ -37,8 +37,18 @@ Thumbs.db
 
 # 报告（保留docx）
 report/*.pdf
+report/*.docx
+report/*学习指南*
 *.pptx
 ~$*
+
+# 隐私文件（含真实姓名）
+答辩讲稿.md
+答辩讲稿.docx
+代码解释文档.docx
+
+# 调试符号
+*.pdb
 
 # Qt Creator 本地配置
 .qtcreator/
